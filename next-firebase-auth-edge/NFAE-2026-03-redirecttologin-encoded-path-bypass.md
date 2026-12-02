@@ -49,7 +49,7 @@ Where sign-up is open, any registered user could already open such a page, so th
 - Fixed in: no fixed release was known when this report was drafted.
 - Other versions were not tested.
 
-Tested on a local Next.js lab with synthetic accounts and data only; no live deployment was tested. Version tested: 1.12.1.
+Tested on a local Next.js lab with synthetic accounts and data only; no live deployment was tested. Versions tested: 1.12.1 and 1.13.0-canary.1.
 
 ### Severity
 
