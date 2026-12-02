@@ -5,6 +5,17 @@ Contact: thientc84@gmail.com
 
 Times are UTC and come from my research log. "Found" is when the issue was first recorded as a lead and "Confirmed" is when I reproduced it in the lab. A dash means the time was not recorded. CVSS is the 3.1 base score I proposed; the vendor or CNA may score it differently.
 
+## next-firebase-auth-edge
+
+- Source: https://github.com/awinogrodzki/next-firebase-auth-edge · npm `next-firebase-auth-edge`
+- Tested version: 1.12.1 (latest release at test time) and 1.13.0-canary.1
+
+| ID | Issue | CVSS 3.1 | Found (UTC) | Confirmed (UTC) | CVE | Status |
+|---|---|---|---|---|---|---|
+| [NFAE-2026-01](next-firebase-auth-edge/NFAE-2026-01-gettokens-accepts-disabled-user-session.md) | `getTokens` accepts the session cookie of a disabled or revoked user | 5.4 | — | — | pending (requested from VulDB 2026-12-02) | Missing expiry check is public in upstream issue [#362](https://github.com/awinogrodzki/next-firebase-auth-edge/issues/362) (opened 2026-10-02, still open); confirmed there 2026-12-01 |
+| [NFAE-2026-02](next-firebase-auth-edge/NFAE-2026-02-login-route-ignores-checkrevoked.md) | Login route issues a new session for a revoked ID token although `checkRevoked` is on | 4.8 | — | — | pending (requested from VulDB 2026-12-02) | Vendor contact requested 2026-12-02 via a public issue (contact request only; no private channel) |
+| [NFAE-2026-03](next-firebase-auth-edge/NFAE-2026-03-redirecttologin-encoded-path-bypass.md) | `redirectToLogin` matches `privatePaths` against the undecoded path | 5.3 | — | — | pending (requested from VulDB 2026-12-02) | Vendor contact requested 2026-12-02 via a public issue (contact request only; no private channel) |
+
 ## mall
 
 - Source: https://github.com/macrozheng/mall (no published package; deployed from source)
