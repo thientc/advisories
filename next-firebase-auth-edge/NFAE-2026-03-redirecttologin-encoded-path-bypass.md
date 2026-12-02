@@ -3,7 +3,7 @@
 - Product: awinogrodzki/next-firebase-auth-edge (https://github.com/awinogrodzki/next-firebase-auth-edge), npm `next-firebase-auth-edge`
 - Reporter: thientc (VinSOC)
 - Vendor status: contact requested on 2026-12-02 through public issue [#365](https://github.com/awinogrodzki/next-firebase-auth-edge/issues/365) (contact request only, no technical details). The repository has no `SECURITY.md` and GitHub private vulnerability reporting is not enabled.
-- CVE: requested through VulDB on 2026-12-01.
+- CVE: requested through VulDB on 2026-12-02 (submit #1130879), pending.
 
 ### Summary
 
@@ -66,6 +66,6 @@ CVSS 3.1 base score **5.3** (Medium): `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/
 
 ### CVE
 
-Requested through VulDB on 2026-12-01 (GitHub private reporting is not enabled on the repository).
+Requested through VulDB on 2026-12-02, submit #1130879 (GitHub private reporting is not enabled on the repository).
 
 Reported by thientc (VinSOC)
