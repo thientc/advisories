@@ -88,7 +88,7 @@ Nobody gets more rights than the account had or access to other users' data, and
 
 ### Affected versions
 
-- Tested and affected: 1.12.1 (latest stable release) and 1.13.0-canary.1. On the canary I ran the in-lifetime case twice; the expired-token case was run on 1.12.1 only.
+- Tested and affected: 1.12.1 (latest stable release) and 1.13.0-canary.1. On the canary I ran the in-lifetime case twice; the expired-token case ran on both versions (128 seconds after `exp` on 1.12.1, 131 seconds on the canary, where a write also succeeded).
 - Fixed in: no fixed release was known when this report was drafted.
 - Other versions were not tested.
 
