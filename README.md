@@ -5,6 +5,15 @@ Contact: thientc84@gmail.com
 
 Times are UTC and come from my research log. "Found" is when the issue was first recorded as a lead and "Confirmed" is when I reproduced it in the lab. A dash means the time was not recorded. CVSS is the 3.1 base score I proposed; the vendor or CNA may score it differently.
 
+## FluentAuth
+
+- Source: https://wordpress.org/plugins/fluent-security/
+- Tested version: 3.2.0 (latest release at test time)
+
+| ID | Issue | CVSS 3.1 | Found (UTC) | Confirmed (UTC) | CVE | Status |
+|---|---|---|---|---|---|---|
+| [FLUENTAUTH-2026-01](fluentauth/FLUENTAUTH-2026-01-magic-link-xmlrpc-skips-totp.md) | A magic login link redeemed at `xmlrpc.php` signs in without the authenticator-app code | 8.1 | 2026-12-03 16:08 | 2026-12-03 23:22 | not assigned | Reported to the vendor 2026-12-04 by email, accepted; no fixed release as of 2026-12-17 |
+
 ## next-firebase-auth-edge
 
 - Source: https://github.com/awinogrodzki/next-firebase-auth-edge · npm `next-firebase-auth-edge`
