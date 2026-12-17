@@ -5,6 +5,15 @@ Contact: thientc84@gmail.com
 
 Times are UTC and come from my research log. "Found" is when the issue was first recorded as a lead and "Confirmed" is when I reproduced it in the lab. A dash means the time was not recorded. CVSS is the 3.1 base score I proposed; the vendor or CNA may score it differently.
 
+## Fluent Forms
+
+- Source: https://wordpress.org/plugins/fluentform/
+- Tested version: 6.2.17 (latest release at test time)
+
+| ID | Issue | CVSS 3.1 | Found (UTC) | Confirmed (UTC) | CVE | Status |
+|---|---|---|---|---|---|---|
+| [FLUENT-FORMS-2026-01](fluent-forms/FLUENT-FORMS-2026-01-unauth-embed-post-id-post-and-meta-disclosure.md) | Unauthenticated read of non-public post titles (and, with hand-typed smart codes, bodies and meta) through `__fluent_form_embded_post_id` | 5.3 | 2026-11-26 16:03 | 2026-11-26 16:20 | pending (requested from VulDB 2026-12-17, submit #1171838) | Reported to the vendor 2026-12-01 by email, accepted; 6.2.18, 7.0.0 and 7.0.1 released since, not retested |
+
 ## FluentAuth
 
 - Source: https://wordpress.org/plugins/fluent-security/
