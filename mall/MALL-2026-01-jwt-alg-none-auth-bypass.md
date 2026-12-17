@@ -3,7 +3,6 @@
 - Product: macrozheng/mall (https://github.com/macrozheng/mall)
 - Reporter: thientc (VinSOC)
 - Vendor status: no private reporting channel (GitHub private vulnerability reporting disabled, no SECURITY.md); vendor notified on 2026-11-18 via public GitHub issue https://github.com/macrozheng/mall/issues/1042 (contact request, no technical details), no reply as of 2026-11-22
-- CVE: requested from MITRE on 2026-11-22, pending
 
 ## Summary
 
