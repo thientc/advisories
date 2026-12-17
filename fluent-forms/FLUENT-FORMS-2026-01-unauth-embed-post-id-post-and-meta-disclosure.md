@@ -6,7 +6,7 @@
 - CWE: CWE-639, Authorization Bypass Through User-Controlled Key (effect: CWE-200, Exposure of Sensitive Information to an Unauthorized Actor)
 - Reporter: thientc (VinSOC)
 - Vendor status: reported to WPManageNinja (contact_support@wpmanageninja.com) on 2026-12-01 and accepted the same day. Fluent Forms 6.2.18, 7.0.0 and 7.0.1 have been released since (7.0.1 on 2026-12-15); their changelogs do not name this issue and they have not been retested.
-- CVE: not assigned yet
+- CVE: pending (requested from VulDB on 2026-12-17)
 
 ## Summary
 
